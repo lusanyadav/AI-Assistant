@@ -1,3 +1,4 @@
+# Here we uese chromadb to store and search embedding of vector efficiently
 import chromadb
 
 chroma = chromadb.Client()
