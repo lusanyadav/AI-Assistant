@@ -1,6 +1,6 @@
 {
   "title": "Explain chroma db in 50 words.",
-  "updated": "2026-12-06 17-48-17",
+  "updated": "2026-12-13 22-42-19",
   "messages": [
     {
       "role": "user",
@@ -25,6 +25,33 @@
     {
       "role": "assistant",
       "content": "The last message we discussed was the difference between AI and ML."
+    },
+    {
+      "role": "user",
+      "content": "what is city name?"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_ywh92jzi",
+          "type": "function",
+          "function": {
+            "name": "get_user_city",
+            "arguments": "{}"
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "tool_call_id": "call_ywh92jzi",
+      "content": "Banglore"
+    },
+    {
+      "role": "assistant",
+      "content": "Your city is Bangalore."
     }
   ]
 }

@@ -84,7 +84,7 @@ TOOLS=[
         "type":"function",
         "function":{
             "name":"search_knowledge_base",
-            "description":"Searche the company knowledge base: leave, medical, Hr, Hiring, Tech, incident, reports and travel expense policies. Use it for any questions related to company policies and documents. Returns the most revelevant passages with their source.",
+            "description":"Search the company knowledge base: leave, medical, Hr, Hiring, Tech, incident, reports and travel expense policies. Use it for any questions related to company policies and documents. Returns the most revelevant passages with their source.",
             "parameters":{
                 "type":"object",
                 "properties":{
